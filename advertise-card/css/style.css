@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+button:focus, input:focus, textarea:focus {
+	outline: 0;
+}
+
+body {
+  font-family: "Parkinsans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.wrapper {
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.wrapper .advertise_item {
+    max-width: 595px;
+    width: 100%;
+    margin: 0 auto;
+    background: #4A3AFF;
+    border-radius: 10px;
+    position: relative;
+    padding: 35px 25px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.wrapper .advertise_item .shape {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.wrapper .advertise_item .woman {
+    position: absolute;
+    right: 11px;
+    width: 211px;
+    bottom: 0;
+}
+
+.wrapper .advertise_item h2 {
+	font-size: 35px;
+	font-weight: 700;
+}
+
+.wrapper .advertise_item h2 span {
+	font-weight: 400 !important;
+}
+
+.wrapper .advertise_item .bar {
+    position: relative;
+    width: 256px;
+    height: 3px;
+    background: #ffffff;
+    display: block;
+    margin: 10px 0 20px 0;
+}
+
+.wrapper .advertise_item .bar::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    background: #ffffff;
+    border-radius: 50%;
+    z-index: 1;
+    transform: translateY(-50%);
+}
+
+.wrapper .advertise_item p {
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.wrapper .advertise_item a {
+	height: 50px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 35px;
+	background: #ffffff;
+	color: #000000;
+	font-size: 14px;
+	font-weight: 700;
+	text-decoration: none;
+	border-radius: 50px;
+	transition: 0.4s all ease-in-out;
+}
+
+.wrapper .advertise_item a:hover {
+	opacity: 0.7;
+}
+
+.position_relative {
+	position: relative;
+}
